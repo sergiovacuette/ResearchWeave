@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ResearchWeave Collect</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main>
+    <header><div><strong>ResearchWeave</strong><span>Collect</span></div><small id="version"></small></header>
+    <div id="appStatus" class="status">Checking local app…</div>
+    <section>
+      <label for="collectionSelect">Collection</label>
+      <select id="collectionSelect"></select>
+      <div id="collectionSyncNote" class="subtle"></div>
+      <div id="collectionSettingsSummary" class="settings-summary"></div>
+    </section>
+    <section>
+      <label>Current source</label>
+      <div id="pageStatus" class="status">Checking current page…</div>
+      <div id="groupUrl" class="subtle"></div>
+    </section>
+    <button id="collectButton" class="primary" disabled>Collect one visible post</button>
+    <div id="message" class="message" hidden></div>
+    <button id="openDataButton" class="secondary" hidden>Open Dataset Browser</button>
+
+    <section>
+      <label id="batchModeLabel">Batch collection (by date range)</label>
+      <div class="date-range">
+        <input type="date" id="fromDate" aria-label="From date">
+        <span>→</span>
+        <input type="date" id="toDate" aria-label="To date">
+      </div>
+      <div id="overlapNote" class="subtle"></div>
+      <button id="batchStartButton" class="primary" disabled>Start batch collection</button>
+      <button id="batchStopButton" class="secondary" hidden>Stop</button>
+      <button id="batchResetButton" class="secondary" hidden>Reset collection state</button>
+      <div id="batchStats" class="subtle"></div>
+      <div id="batchStatus" class="subtle"></div>
+    </section>
+
+    <footer>"Collect one visible post" also attempts its comments and replies. Whether batch collection does too is set per collection on the Collection page.</footer>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>

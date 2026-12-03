@@ -39,10 +39,24 @@ approval covers them.
 
 ## Browsers
 
-| Browser | How it is installed |
-|---|---|
-| Chrome | Chrome Web Store |
-| Firefox | Signed `.xpi` distributed by the project |
+| Browser | How it is installed | Source |
+|---|---|---|
+| Chrome | Chrome Web Store | [`chrome/`](chrome) in this repository |
+| Firefox | Signed `.xpi` distributed by the project | Maintained separately by the project |
+
+## Source
+
+[`chrome/`](chrome) holds the Chrome extension exactly as submitted to the Chrome
+Web Store. To run it from source:
+
+1. Open `chrome://extensions`.
+2. Turn on **Developer mode** (top right). It has to stay on: since Chrome 134 an
+   unpacked extension is disabled when that switch is off.
+3. **Load unpacked**, and choose the `chrome/` folder.
+
+The Firefox build shares the same `content.js`, `background.js` and `popup.*`; only
+the manifest differs (`background.scripts` instead of `background.service_worker`,
+plus `browser_specific_settings`).
 
 ## Privacy
 
