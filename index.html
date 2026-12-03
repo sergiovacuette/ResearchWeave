@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ResearchWeave Collect — Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    max-width: 44rem; margin: 0 auto; padding: 2.5rem 1.25rem 5rem;
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: #1b1f1e; background: #fff;
+  }
+  @media (prefers-color-scheme: dark) { body { color: #e6eae9; background: #15191a; } }
+  h1 { font-size: 1.7rem; line-height: 1.25; margin: 0 0 .35rem; }
+  h2 { font-size: 1.15rem; margin: 2.2rem 0 .6rem; }
+  h3 { font-size: 1rem; margin: 1.4rem 0 .4rem; }
+  .meta { color: #6b7572; font-size: .9rem; margin: 0 0 2rem; }
+  @media (prefers-color-scheme: dark) { .meta { color: #9aa5a2; } }
+  code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .9em;
+         background: rgba(127,127,127,.15); padding: .1em .35em; border-radius: .25em; }
+  ul { padding-left: 1.3rem; }
+  li { margin: .3rem 0; }
+  table { border-collapse: collapse; width: 100%; margin: .8rem 0; font-size: .95rem; }
+  th, td { text-align: left; vertical-align: top; padding: .5rem .6rem; border-bottom: 1px solid rgba(127,127,127,.3); }
+  th { font-weight: 600; }
+  .box { border-left: 3px solid #0f6b5c; padding: .1rem 0 .1rem 1rem; margin: 1.2rem 0; }
+</style>
+</head>
+<body>
+
+<h1>ResearchWeave Collect — Privacy Policy</h1>
+<p class="meta">Last updated: 3 December 2026</p>
+
+<div class="box">
+<p>This policy covers the <strong>ResearchWeave Collect</strong> browser extension for Chrome and
+Firefox, and its relationship with the <strong>ResearchWeave</strong> desktop application that
+runs on the researcher's own computer.</p>
+</div>
+
+<h2>In short</h2>
+<ul>
+  <li>The extension reads posts and comments from Facebook group pages that the researcher is
+      already signed in to and viewing, and hands them to the ResearchWeave application running on
+      the same computer.</li>
+  <li>The extension sends data to <code>127.0.0.1:8765</code> only. It contacts no remote server of
+      its own, contains no analytics and no tracking, and sells or transfers nothing to third
+      parties.</li>
+  <li>Collected material is stored on the researcher's own computer. It reaches the project's
+      server only in the two cases described under <a href="#server">The project's server</a>.</li>
+</ul>
+
+<h2>Who this is for</h2>
+<p>ResearchWeave is a tool for academic research. It is used by named researchers on their own
+computers, for studies with their own ethical and institutional authorisation. It is not a consumer
+product and it is not a data broker: the researcher using it remains responsible for the data they
+collect and share, and the data-handling rules of their project apply.</p>
+
+<h2>What the extension does</h2>
+<p>The extension runs only on pages under <code>facebook.com/groups/</code>. On those pages, when
+the researcher starts a collection from the extension's own panel, it reads the content that is
+already visible to that researcher's Facebook account, opens the comments of each post so they can
+be read, and sends the result to the ResearchWeave application on the same computer.</p>
+<p>The extension does not log in, does not post, comment, react or vote, does not send friend
+requests or messages, and does not read any page outside the groups the researcher opens.</p>
+
+<h2>What is collected</h2>
+<ul>
+  <li>The text of the post or comment, its author, the thread it belongs to, and its date.</li>
+  <li>Names appearing in the text are replaced by stable placeholders such as <code>[user3]</code>,
+      unless the Collection has been set to keep real names.</li>
+  <li>Media is captured only if the Collection has been set to capture media.</li>
+  <li>Keeping real names and capturing media are each an explicit choice, made per Collection, to be
+      made only when the researcher's consent or ethics approval covers it.</li>
+</ul>
+
+<h2>Where the data is</h2>
+
+<h3>On the researcher's computer</h3>
+<p>Everything collected, coded and analysed is stored locally, in
+<code>%LOCALAPPDATA%\ResearchWeave\data</code>, and writing documents in
+<code>Documents\ResearchWeave</code>.</p>
+
+<h3 id="server">On the project's server</h3>
+<p>Only two things reach it:</p>
+<ul>
+  <li><strong>Texts sent for AI processing</strong>, which are processed in memory and not
+      stored.</li>
+  <li><strong>What the researcher shares with other researchers</strong> — items to code, codings,
+      writing documents, Collections. These are stored encrypted in Switzerland, readable only by
+      the members who need them, and deleted 30 days after the sharing is closed. The server's
+      backups keep them for up to 14 days more.</li>
+</ul>
+
+<h2>What leaves the researcher's computer</h2>
+<p>Only through the application's own mechanisms, each of which is recorded:</p>
+<ul>
+  <li>what the researcher shares with other researchers;</li>
+  <li>exports, which are pseudonymised by default.</li>
+</ul>
+<p>The project's rules forbid using email attachments, public or non-expiring links, and external
+storage or AI services for research data.</p>
+
+<h2>Permissions the extension requests</h2>
+<table>
+  <tr><th>Permission</th><th>Why it is needed</th></tr>
+  <tr><td><code>storage</code></td>
+      <td>To keep the collection settings (chosen Collection, date range, options) and the state of a
+          running collection, so it can be resumed if the tab changes page.</td></tr>
+  <tr><td><code>tabs</code></td>
+      <td>To know which tab a collection is running in, and to bring that tab back to the group if
+          Facebook navigates it away while the collection is in progress.</td></tr>
+  <tr><td><code>facebook.com/groups/*</code></td>
+      <td>The material being collected is on those pages. The extension is injected nowhere
+          else.</td></tr>
+  <tr><td><code>127.0.0.1:8765</code>, <code>localhost:8765</code></td>
+      <td>To deliver the collected material to the ResearchWeave application running on the same
+          computer.</td></tr>
+</table>
+
+<h2>What the extension does not do</h2>
+<ul>
+  <li>It does not sell or transfer data to third parties.</li>
+  <li>It does not use the data for anything outside the purpose described here.</li>
+  <li>It does not use the data to determine creditworthiness or for lending purposes.</li>
+  <li>It contains no analytics, no advertising and no tracking of the researcher's browsing.</li>
+  <li>It loads and executes no remote code.</li>
+</ul>
+
+<h2>Responsibilities of the researcher using it</h2>
+<ul>
+  <li>Share identifiable data only when their authorisation covers it. The application asks for the
+      choice and records it.</li>
+  <li>On leaving a shared space or the project, delete the copies of shared data no longer
+      needed.</li>
+  <li>Report improper sharing, an exposed credential or a lost device to the project lead as soon as
+      it is noticed, so that access can be revoked.</li>
+</ul>
+
+<h2>Changes to this policy</h2>
+<p>Changes are published on this page, and the date at the top is updated.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy or about data handling in ResearchWeave:
+<strong>CONTACT_EMAIL_HERE</strong></p>
+
+</body>
+</html>
